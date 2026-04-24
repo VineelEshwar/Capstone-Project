@@ -1,0 +1,40 @@
+.recommendations-page {
+    min-height: 100vh;
+    padding: var(--spacing-2xl) 0;
+}
+
+.recommendations-header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.recommendations-header h1 {
+    background: linear-gradient(135deg, var(--primary-light) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: var(--font-size-lg);
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.loading-state,
+.error-state,
+.no-results {
+    text-align: center;
+    padding: var(--spacing-2xl);
+}
+
+@media (max-width: 768px) {
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+    }
+}

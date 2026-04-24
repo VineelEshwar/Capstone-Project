@@ -1,0 +1,17 @@
+/* Page Container Styles */
+
+.page-container {
+    padding: var(--spacing-2xl);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.page-container h1 {
+    font-size: var(--font-size-3xl);
+    color: #111827;
+    margin-bottom: var(--spacing-md);
+}
+
+.page-container p {
+    color: #6B7280;
+    font-size: var(--font-size-lg);
+}
